@@ -1,0 +1,9 @@
+{
+  "name": "T RYANAIR OR",
+  "description": "A dual-screen airplane racing game controlled by your phone tilt.",
+  "requestFramePermissions": [
+    "accelerometer",
+    "gyroscope"
+  ],
+  "majorCapabilities": []
+}
